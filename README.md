@@ -1,0 +1,1 @@
+# confartigianato-catania-app
